@@ -1,14 +1,22 @@
 <!DOCTYPE html>
-<html lang="en-AU">
+<html lang="en-AU" data-region="au">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Property Fear &amp; Greed Index</title>
-<meta name="description" content="A daily read on Australian property market sentiment, scored from the news that moves buyers and sellers. Updated every weekday morning.">
+<title>Property Fear &amp; Greed Index: Australian property market sentiment today</title>
+<meta name="description" content="Australian property sentiment today: 33/100 (Fear). A daily fear and greed index for the Australian housing market, scored from property news and auction clearance rates. Updated every weekday morning.">
 <link rel="canonical" href="https://fearandgreed.property/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Property Fear &amp; Greed Index">
 <meta property="og:url" content="https://fearandgreed.property/">
-<meta property="og:title" content="Property Fear & Greed Index">
-<meta property="og:description" content="Is the Australian property market in fear or greed today? A daily sentiment index scored from property news and auction results.">
+<meta property="og:title" content="Property Fear &amp; Greed Index: Australian property market sentiment today">
+<meta property="og:description" content="Australian property sentiment today: 33/100 (Fear). A daily fear and greed index for the Australian housing market, scored from property news and auction clearance rates. Updated every weekday morning.">
+<meta property="og:image" content="https://fearandgreed.property/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fearandgreed.property/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -34,6 +42,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--neutral);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Property Fear & Greed Index: Australian property market sentiment today", "description": "Australian property sentiment today: 33/100 (Fear). A daily fear and greed index for the Australian housing market, scored from property news and auction clearance rates. Updated every weekday morning.", "url": "https://fearandgreed.property/", "creator": {"@type": "Organization", "name": "KeBox", "description": "Your property dashboard"}, "isAccessibleForFree": true, "temporalCoverage": "2026-07-01/2026-12-04", "dateModified": "2026-12-04", "spatialCoverage": {"@type": "Place", "name": "Australia"}, "keywords": ["property market sentiment", "fear and greed index", "Australian housing market", "auction clearance rates", "property market today"], "variableMeasured": "Property Fear & Greed Index (0 = extreme fear, 100 = extreme greed)", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://fearandgreed.property/data.json"}}</script>
 </head>
 <body>
 
@@ -47,7 +56,7 @@ nav.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap
 </style>
 <nav class="top" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#today">
+    <a class="brand" href="/">
       <svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#EE6A6A"/><stop offset=".5" stop-color="#EFB95B"/><stop offset="1" stop-color="#8FE07F"/></linearGradient></defs><path d="M3 17a12 12 0 0 1 24 0" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linecap="round"/><path d="M15 17 9 8" stroke="#2B3440" stroke-width="2.4" stroke-linecap="round"/><circle cx="15" cy="17" r="2.4" fill="#2B3440"/></svg>
       Property Fear &amp; Greed
     </a>
@@ -87,20 +96,20 @@ nav.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap
 <header class="hero" id="today">
   <div class="wrap hgrid">
     <div>
-      <h1 id="headline">How does Australia feel about property today?</h1>
+      <h1 id="headline">Australian property sentiment is in fear</h1>
       <p class="lede">A daily read on the Australian housing market, scored from the news that moves buyers and sellers and from weekend auction results. Updated every weekday morning.</p>
-      <p class="asof" id="asof"></p>
+      <p class="asof" id="asof">Latest reading Friday 4 December 2026, from 6 stories scored that morning.</p>
     </div>
-    <div class="pulse" role="group" aria-label="Today's reading">
+    <div class="pulse" role="group" aria-label="Today's reading" style="--kc:var(--fear);--bc:var(--fear)">
       <div class="ptop">
-        <div><div class="eyebrow" id="eyebrow">Market pulse · Australia</div><div class="mood" id="mood">Loading…</div></div>
-        <div class="badge" id="badge"><b class="num" id="reading">–</b><span>/ 100</span></div>
+        <div><div class="eyebrow" id="eyebrow">Market pulse · Australia</div><div class="mood" id="mood" style="color:var(--fear)">Fear</div></div>
+        <div class="badge" id="badge"><b class="num" id="reading">33</b><span>/ 100</span></div>
       </div>
-      <div class="bar" aria-hidden="true"><i class="tick" style="left:20%"></i><i class="tick" style="left:40%"></i><i class="tick" style="left:60%"></i><i class="tick" style="left:80%"></i><div class="knob" id="knob"></div></div>
+      <div class="bar" aria-hidden="true"><i class="tick" style="left:20%"></i><i class="tick" style="left:40%"></i><i class="tick" style="left:60%"></i><i class="tick" style="left:80%"></i><div class="knob" id="knob" style="left:32.6%"></div></div>
       <div class="zones" aria-hidden="true"><span style="left:20%">20</span><span style="left:40%">40</span><span style="left:60%">60</span><span style="left:80%">80</span></div>
       <div class="ends"><span class="f">Extreme fear</span><span class="g">Extreme greed</span></div>
-      <p class="note" id="note"></p>
-      <div class="hist num" id="hist"></div>
+      <p class="note" id="note">Unchanged at 33. The latest news pulled sentiment lower.</p>
+      <div class="hist num" id="hist"><div><small>Previous day</small><b style="color:var(--fear)">33</b><em style="color:var(--fear)">Fear</em></div><div><small>1 week ago</small><b style="color:var(--fear)">37</b><em style="color:var(--fear)">Fear</em></div><div><small>1 month ago</small><b style="color:var(--fear)">25</b><em style="color:var(--fear)">Fear</em></div><div><small>Average since 1 Jul</small><b style="color:var(--fear)">38</b><em style="color:var(--fear)">Fear</em></div></div>
     </div>
   </div>
 </header>
@@ -109,9 +118,9 @@ nav.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap
 .states{padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;margin-top:18px}
 @media(min-width:1000px){.sgrid{grid-template-columns:repeat(9,minmax(0,1fr))}}
-.st{font:inherit;color:var(--ink);text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;min-height:44px}
+.st{display:block;text-decoration:none;font:inherit;color:var(--ink);text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;min-height:44px}
 .st:hover{border-color:var(--muted)}
-.st[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
+.st[aria-current=page]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
 .st small{display:block;color:var(--muted);font-size:.8rem}
 .st b{display:block;font-family:"Inter Tight",sans-serif;font-size:1.7rem;line-height:1.1;margin-top:4px}
 .st em{font-style:normal;font-size:.82rem;font-weight:600}
@@ -122,7 +131,7 @@ nav.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap
 <section class="states" id="states" aria-label="Index by state">
   <div class="wrap">
     <div class="head"><div><h2>Around the country</h2><p class="lede" style="margin-bottom:0">Each state has its own index: national news counts in full, that state's stories count 1.5 times, other states' stories count half, and its capital's auction results replace the national rate.</p></div></div>
-    <div class="sgrid num" id="sgrid"></div>
+    <div class="sgrid num" id="sgrid"><a class="st" href="/" aria-current="page"><small>Australia</small><b style="color:var(--fear)">33</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:32.6%;background:var(--fear)"></span></i></a><a class="st" href="/nsw/"><small>NSW</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 3</small><i><span style="width:34.8%;background:var(--fear)"></span></i></a><a class="st" href="/vic/"><small>Victoria</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/qld/"><small>Queensland</small><b style="color:var(--fear)">32</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:31.6%;background:var(--fear)"></span></i></a><a class="st" href="/wa/"><small>WA</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 2</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/sa/"><small>SA</small><b style="color:var(--fear)">34</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:34.3%;background:var(--fear)"></span></i></a><a class="st" href="/tas/"><small>Tasmania</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 3</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/act/"><small>ACT</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/nt/"><small>NT</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 3</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a></div>
     <p class="snote" id="snote"></p>
   </div>
 </section>
@@ -230,7 +239,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
     </div>
     <div class="card">
       <p style="color:var(--muted);font-size:.9rem;margin:0 0 10px">Created by</p>
-      <img src="kebox-logo.png" alt="KeBox" width="220" height="64" style="display:block;width:220px;max-width:100%;height:auto">
+      <img src="/kebox-logo.png" alt="KeBox" width="220" height="64" style="display:block;width:220px;max-width:100%;height:auto">
       <p style="color:var(--muted);margin:10px 0 0">Your property dashboard.</p>
     </div>
   </div>
@@ -239,7 +248,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);f
 <footer>
   <div class="wrap">
     <p>The Property Fear &amp; Greed Index is a media sentiment indicator based on published news and auction results. It is not a market forecast, valuation or financial advice. Speak to a licensed professional before making property or financial decisions.</p>
-    <p id="foot" class="num"></p>
+    <p id="foot" class="num">Data runs 1 Jul to Friday 4 December 2026 · 103 trading days · 411 stories scored.</p>
     <p>fearandgreed.property</p>
   </div>
 </footer>
@@ -288,7 +297,7 @@ function hero(){
   $("#eyebrow").textContent="Market pulse · "+R.n;
   $("#mood").textContent=b.l;$("#mood").style.color=b.c;$("#reading").textContent=r.idx;
   requestAnimationFrame(()=>{$("#knob").style.left=r.exact+"%"});
-  $("#headline").textContent=`${region==="au"?"Australian":R.n==="ACT"?"Canberra":R.n} property sentiment is in ${b.l.toLowerCase()}`;
+  $("#headline").textContent=`${{au:"Australian",nsw:"New South Wales",vic:"Victoria",qld:"Queensland",wa:"Western Australia",sa:"South Australia",tas:"Tasmania",act:"Canberra",nt:"Northern Territory"}[region]} property sentiment is in ${b.l.toLowerCase()}`;
   $("#asof").textContent=`Latest reading ${fDate(r.date)}, from ${r.neg+r.pos} stories scored that morning.`;
   const ch=r.idx-r.prev,move=ch===0?`Unchanged at ${r.idx}.`:`${ch<0?"Down":"Up"} ${Math.abs(ch)} from ${r.prev}.`;
   const pull=r.news==null?"":r.news<r.prevExact-.5?" The latest news pulled sentiment lower.":r.news>r.prevExact+.5?" The latest news lifted sentiment.":" The latest news was in line with recent mood.";
@@ -301,8 +310,7 @@ function hero(){
 
 function states(){
   $("#sgrid").innerHTML=Object.entries(REG).map(([k,R])=>{const h=ALL[k],r=h[h.length-1],b=band(r.exact),ch=r.idx-h[Math.max(0,h.length-6)].idx;
-    return `<button class="st" data-k="${k}" aria-pressed="${k===region}"><small>${esc(R.n)}</small><b style="color:${b.c}">${r.idx}</b><em style="color:${b.c}">${b.l}</em><small>Week ${ch===0?"flat":(ch>0?"▲ ":"▼ ")+Math.abs(ch)}</small><i><span style="width:${r.exact}%;background:${b.c}"></span></i></button>`}).join("");
-  document.querySelectorAll(".st").forEach(b=>b.addEventListener("click",()=>{setRegion(b.dataset.k);document.getElementById("today").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}));
+    return `<a class="st" href="${k==="au"?"/":"/"+k+"/"}"${k===region?' aria-current="page"':""}><small>${esc(R.n)}</small><b style="color:${b.c}">${r.idx}</b><em style="color:${b.c}">${b.l}</em><small>Week ${ch===0?"flat":(ch>0?"▲ ":"▼ ")+Math.abs(ch)}</small><i><span style="width:${r.exact}%;background:${b.c}"></span></i></a>`}).join("");
   const R=REG[region];
   if(region==="au"){$("#snote").textContent="Showing the national index. Pick a state to see its own reading.";return}
   const since=H[Math.max(0,H.length-22)].date,n=days.filter(d=>d.date>=since).reduce((s,d)=>s+(d.articles||[]).filter(a=>a.geo&&a.geo.state===R.s&&a.geo.level!=="national").length,0);
@@ -396,7 +404,6 @@ function chover(ev){
 
 function setRegion(k){
   region=REG[k]?k:"au";H=ALL[region];
-  try{history.replaceState(null,"",region==="au"?location.pathname:"#"+region)}catch(e){}
   hero();states();line();clr();
   const pick=$("#daypick"),cur=pick.value;pick.innerHTML=[...H].reverse().map(r=>`<option value="${esc(r.date)}">${esc(fDay(r.date))} · ${r.neg+r.pos} stories</option>`).join("");
   if(cur&&H.some(r=>r.date===cur))pick.value=cur;arts(pick.value||H[H.length-1].date);
@@ -404,18 +411,18 @@ function setRegion(k){
 function render(){
   days.sort((a,b)=>a.date<b.date?-1:1);if(!days.length)return;
   for(const k in REG)ALL[k]=build(k);
-  const h=location.hash.slice(1);setRegion(REG[h]?h:"au");
+  setRegion(REG[document.documentElement.dataset.region]?document.documentElement.dataset.region:"au");
 }
 
 document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{range=+b.dataset.r;document.querySelectorAll(".tabs button").forEach(o=>o.setAttribute("aria-pressed",o===b));line()}));
 $("#daypick").addEventListener("change",e=>arts(e.target.value));
 $("#lineFig").addEventListener("pointermove",hover);
 $("#lineFig").addEventListener("pointerleave",()=>{$("#tip").style.opacity=0;const xh=$("#xh");if(xh)xh.setAttribute("opacity","0")});
-window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(REG[h]&&days.length)setRegion(h)});
+{const h=location.hash.slice(1);if(REG[h]&&h!=="au")location.replace("/"+h+"/")}
 $("#clrFig").addEventListener("pointermove",chover);$("#clrFig").addEventListener("pointerleave",()=>{$("#ctip").style.opacity=0;const xh=$("#cxh");if(xh)xh.setAttribute("opacity","0")});
 const ro=new ResizeObserver(()=>{if(H.length){line();clr()}});ro.observe($("#lineFig"));ro.observe($("#clrFig"));
 
-fetch("data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+fetch("/data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
   .then(j=>{days=Array.isArray(j)?j:(j.days||[]);AUC=(j.auctions||[]).slice().sort((a,b)=>a.week<b.week?-1:1);render()})
   .catch(()=>{$("#mood").textContent="Data unavailable";$("#note").textContent="Couldn't load today's reading. Please refresh in a moment."});
 }

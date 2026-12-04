@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-region="vic">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victoria Property Fear &amp; Greed Index: Melbourne property market sentiment today</title>
+<meta name="description" content="Victoria property sentiment today: 35/100 (Fear). A daily fear and greed index for the Melbourne and VIC housing market, scored from property news and auction results. Updated every weekday.">
+<link rel="canonical" href="https://fearandgreed.property/vic/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Property Fear &amp; Greed Index">
+<meta property="og:url" content="https://fearandgreed.property/vic/">
+<meta property="og:title" content="Victoria Property Fear &amp; Greed Index: Melbourne property market sentiment today">
+<meta property="og:description" content="Victoria property sentiment today: 35/100 (Fear). A daily fear and greed index for the Melbourne and VIC housing market, scored from property news and auction results. Updated every weekday.">
+<meta property="og:image" content="https://fearandgreed.property/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fearandgreed.property/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* COLOUR: built to sit beside realestate.com.au: white ground, charcoal ink, one crisp red accent, dark pulse card as the hero object.
+   VOICE: a trusted market indicator, calm and factual, like a financial-markets fear & greed page.
+   IDEA: a trading-floor readout for the housing market: one big needle, then the evidence.
+   PICTURE: the Market Pulse card (red-to-green bar, ring marker, score badge), large, first screen.
+   TYPE: Inter Tight + Inter.
+   LAYOUT: nav, hero readout + history strip, trend chart, the day's headlines, auctions, method, about, footer. */
+:root{color-scheme:light;--bg:#FFFFFF;--soft:#F5F6F8;--card:#FFFFFF;--card2:#F0F2F5;--ink:#2B3440;--muted:#626C78;--line:#E1E4E9;--accent:#E4002B;--violet:#E4002B;
+--xfear:#C8102E;--fear:#EF5B5B;--neutral:#F0AE2E;--greed:#4DBA63;--xgreed:#13894A;--cap:#2B3440;--bne:#E4002B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(1.5rem,3.2vw,2rem);line-height:1.1;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(36px,5vw,72px) 0}
+.band:nth-of-type(even){background:var(--soft)}
+.lede{color:var(--muted);max-width:64ch;margin:10px 0 24px}
+.num{font-variant-numeric:tabular-nums}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+:focus-visible{outline:3px solid var(--neutral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Victoria Property Fear & Greed Index: Melbourne property market sentiment today", "description": "Victoria property sentiment today: 35/100 (Fear). A daily fear and greed index for the Melbourne and VIC housing market, scored from property news and auction results. Updated every weekday.", "url": "https://fearandgreed.property/vic/", "creator": {"@type": "Organization", "name": "KeBox", "description": "Your property dashboard"}, "isAccessibleForFree": true, "temporalCoverage": "2026-07-01/2026-12-04", "dateModified": "2026-12-04", "spatialCoverage": {"@type": "Place", "name": "Victoria, Australia"}, "keywords": ["property market sentiment", "fear and greed index", "Australian housing market", "auction clearance rates", "property market today", "Melbourne property market"], "variableMeasured": "Property Fear & Greed Index (0 = extreme fear, 100 = extreme greed)", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://fearandgreed.property/data.json"}}</script>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.brand{color:var(--ink);display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-family:"Inter Tight",sans-serif;font-size:1.05rem}
+.links{display:flex;gap:4px 18px;margin-left:auto;flex-wrap:wrap;font-size:.93rem}
+.links a{text-decoration:none;color:var(--muted);padding:8px 0}.links a:hover{color:var(--accent)}
+@media(max-width:640px){.links{display:none}}
+</style>
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg width="30" height="20" viewBox="0 0 30 20" aria-hidden="true"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#EE6A6A"/><stop offset=".5" stop-color="#EFB95B"/><stop offset="1" stop-color="#8FE07F"/></linearGradient></defs><path d="M3 17a12 12 0 0 1 24 0" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linecap="round"/><path d="M15 17 9 8" stroke="#2B3440" stroke-width="2.4" stroke-linecap="round"/><circle cx="15" cy="17" r="2.4" fill="#2B3440"/></svg>
+      Property Fear &amp; Greed
+    </a>
+    <div class="links"><a href="#trend">Trend</a><a href="#headlines">Headlines</a><a href="#auctions">Auctions</a><a href="#method">How it works</a><a href="#about">About</a></div>
+  </div>
+</nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--soft),var(--bg));padding:clamp(28px,5vw,64px) 0 clamp(36px,5vw,64px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.05;text-wrap:balance}
+.hero .lede{font-size:1.06rem}
+.asof{color:var(--muted);font-size:.92rem}
+.pulse{--card:#2B3440;--card2:#36414F;--ink:#FFFFFF;--muted:#B9C1CB;--line:#46515F;--violet:#FF8A9B;color:var(--ink);background:var(--card);border:0;box-shadow:0 24px 48px -24px rgba(43,52,64,.55);border-radius:28px;padding:clamp(20px,3vw,30px)}
+.ptop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.eyebrow{color:var(--violet);font-weight:600;font-size:.9rem}
+.mood{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:clamp(2rem,5vw,2.6rem);line-height:1.05;margin-top:2px}
+.badge{flex:none;border:1.5px solid color-mix(in srgb,var(--bc,var(--neutral)) 55%,transparent);background:var(--card2);border-radius:20px;padding:6px 18px 8px;display:flex;align-items:baseline;gap:4px}
+.badge b{font-family:"Inter Tight",sans-serif;font-size:clamp(2.6rem,8vw,3.6rem);font-weight:800;line-height:1;letter-spacing:-.03em}
+.badge span{color:var(--muted);font-weight:600}
+.bar{position:relative;height:16px;border-radius:99px;margin:34px 12px 0;background:linear-gradient(90deg,var(--xfear),var(--fear) 22%,var(--neutral) 50%,var(--greed) 78%,var(--xgreed))}
+.tick{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--card);opacity:.85}
+.knob{position:absolute;top:50%;left:50%;width:34px;height:34px;border-radius:50%;background:var(--card);border:5px solid var(--kc,var(--neutral));transform:translate(-50%,-50%);transition:left 1.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 0 6px color-mix(in srgb,var(--kc,var(--neutral)) 18%,transparent)}
+.zones{position:relative;height:16px;margin:10px 12px 0;font-size:.75rem;color:var(--muted)}
+.zones span{position:absolute;transform:translateX(-50%)}
+.ends{display:flex;justify-content:space-between;margin-top:6px;font-weight:700;font-size:.85rem}
+.ends .f{color:var(--fear)}.ends .g{color:var(--greed)}
+.note{margin:20px 0 0;color:var(--muted);font-size:1.02rem}
+.hist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:22px}
+.hist div{background:var(--card2);border-radius:14px;padding:10px 12px}
+.hist small{display:block;color:var(--muted);font-size:.8rem}
+.hist b{font-family:"Inter Tight",sans-serif;font-size:1.5rem;line-height:1.1}
+.hist em{display:block;font-style:normal;font-size:.8rem}
+@media(max-width:480px){.hist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero" id="today">
+  <div class="wrap hgrid">
+    <div>
+      <h1 id="headline">Victoria property sentiment is in fear</h1>
+      <p class="lede">A daily read on the Australian housing market, scored from the news that moves buyers and sellers and from weekend auction results. Updated every weekday morning.</p>
+      <p class="asof" id="asof">Latest reading Friday 4 December 2026, from 6 stories scored that morning.</p>
+    </div>
+    <div class="pulse" role="group" aria-label="Today's reading" style="--kc:var(--fear);--bc:var(--fear)">
+      <div class="ptop">
+        <div><div class="eyebrow" id="eyebrow">Market pulse · Victoria</div><div class="mood" id="mood" style="color:var(--fear)">Fear</div></div>
+        <div class="badge" id="badge"><b class="num" id="reading">35</b><span>/ 100</span></div>
+      </div>
+      <div class="bar" aria-hidden="true"><i class="tick" style="left:20%"></i><i class="tick" style="left:40%"></i><i class="tick" style="left:60%"></i><i class="tick" style="left:80%"></i><div class="knob" id="knob" style="left:35.2%"></div></div>
+      <div class="zones" aria-hidden="true"><span style="left:20%">20</span><span style="left:40%">40</span><span style="left:60%">60</span><span style="left:80%">80</span></div>
+      <div class="ends"><span class="f">Extreme fear</span><span class="g">Extreme greed</span></div>
+      <p class="note" id="note">Down 1 from 36. The latest news pulled sentiment lower.</p>
+      <div class="hist num" id="hist"><div><small>Previous day</small><b style="color:var(--fear)">36</b><em style="color:var(--fear)">Fear</em></div><div><small>1 week ago</small><b style="color:var(--fear)">39</b><em style="color:var(--fear)">Fear</em></div><div><small>1 month ago</small><b style="color:var(--fear)">26</b><em style="color:var(--fear)">Fear</em></div><div><small>Average since 1 Jul</small><b style="color:var(--fear)">39</b><em style="color:var(--fear)">Fear</em></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.states{padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px;margin-top:18px}
+@media(min-width:1000px){.sgrid{grid-template-columns:repeat(9,minmax(0,1fr))}}
+.st{display:block;text-decoration:none;font:inherit;color:var(--ink);text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;min-height:44px}
+.st:hover{border-color:var(--muted)}
+.st[aria-current=page]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
+.st small{display:block;color:var(--muted);font-size:.8rem}
+.st b{display:block;font-family:"Inter Tight",sans-serif;font-size:1.7rem;line-height:1.1;margin-top:4px}
+.st em{font-style:normal;font-size:.82rem;font-weight:600}
+.st i{display:block;height:5px;border-radius:9px;margin-top:8px;background:var(--card2);position:relative;overflow:hidden}
+.st i span{position:absolute;inset:0 auto 0 0;border-radius:9px}
+.snote{color:var(--muted);font-size:.92rem;margin:14px 0 0;max-width:80ch}
+</style>
+<section class="states" id="states" aria-label="Index by state">
+  <div class="wrap">
+    <div class="head"><div><h2>Around the country</h2><p class="lede" style="margin-bottom:0">Each state has its own index: national news counts in full, that state's stories count 1.5 times, other states' stories count half, and its capital's auction results replace the national rate.</p></div></div>
+    <div class="sgrid num" id="sgrid"><a class="st" href="/"><small>Australia</small><b style="color:var(--fear)">33</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:32.6%;background:var(--fear)"></span></i></a><a class="st" href="/nsw/"><small>NSW</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 3</small><i><span style="width:34.8%;background:var(--fear)"></span></i></a><a class="st" href="/vic/" aria-current="page"><small>Victoria</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/qld/"><small>Queensland</small><b style="color:var(--fear)">32</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:31.6%;background:var(--fear)"></span></i></a><a class="st" href="/wa/"><small>WA</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 2</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/sa/"><small>SA</small><b style="color:var(--fear)">34</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:34.3%;background:var(--fear)"></span></i></a><a class="st" href="/tas/"><small>Tasmania</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 3</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/act/"><small>ACT</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 4</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a><a class="st" href="/nt/"><small>NT</small><b style="color:var(--fear)">35</b><em style="color:var(--fear)">Fear</em><small>Week ▼ 3</small><i><span style="width:35.2%;background:var(--fear)"></span></i></a></div>
+    <p class="snote" id="snote"></p>
+  </div>
+</section>
+
+<style>
+.tabs{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px;gap:2px}
+.tabs button{font:inherit;background:none;border:0;border-radius:9px;min-height:40px;padding:0 16px;cursor:pointer;color:var(--muted);font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);box-shadow:0 8px 20px rgba(43,52,64,.15);border-radius:10px;padding:8px 10px;font-size:.85rem;line-height:1.35;white-space:nowrap;opacity:0;transition:opacity .12s;z-index:2}
+.tip .m{color:var(--muted)}
+.legend{display:flex;gap:6px 18px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin:14px 0 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+</style>
+<section class="band" id="trend">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="trendTitle">The trend</h2><p class="lede" style="margin-bottom:0">Each dot is one weekday's index. It rolls forward from day to day, so one bad headline nudges it rather than swinging it.</p></div>
+      <div class="tabs" role="group" aria-label="Period"><button data-r="30" aria-pressed="false">1M</button><button data-r="90" aria-pressed="true">3M</button><button data-r="0" aria-pressed="false">All</button></div>
+    </div>
+    <div class="chart" style="margin-top:20px"><div class="fig" id="lineFig"><svg id="line" role="img" aria-label="Fear and Greed Index over time"></svg><div class="tip" id="tip"></div></div></div>
+    <div class="legend"><span><i style="background:var(--xfear)"></i>Extreme fear 0–20</span><span><i style="background:var(--fear)"></i>Fear 21–39</span><span><i style="background:var(--neutral)"></i>Neutral 40–60</span><span><i style="background:var(--greed)"></i>Greed 61–79</span><span><i style="background:var(--xgreed)"></i>Extreme greed 80–100</span></div>
+  </div>
+</section>
+
+<style>
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
+.tally{display:flex;gap:6px 20px;flex-wrap:wrap;color:var(--muted);margin:16px 0 8px}
+.tally b{color:var(--ink)}
+ul.arts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ul.arts li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pts{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:1.6rem;line-height:1}
+.pts.neg{color:var(--fear)}.pts.pos{color:var(--greed)}
+.pts small{display:block;font:600 .72rem Inter,sans-serif;color:var(--muted);margin-top:6px}
+.arts a{font-weight:600;color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+.arts p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.src{font-size:.85rem;color:var(--muted);margin-top:4px}
+.geo{display:inline-block;margin-left:8px;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:0 8px}
+</style>
+<section class="band" id="headlines">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>What moved the needle</h2><p class="lede" style="margin-bottom:0">Every story we scored, with the points it carried. Bad news costs more than good news earns.</p></div>
+      <select id="daypick" aria-label="Choose a day"></select>
+    </div>
+    <div class="tally num" id="tally"></div>
+    <ul class="arts" id="arts"></ul>
+  </div>
+</section>
+
+<style>
+.cl{display:flex;gap:10px 28px;flex-wrap:wrap;align-items:baseline;margin:4px 0 18px;color:var(--muted)}
+.cl b{font-family:"Inter Tight",sans-serif;font-size:2rem;color:var(--ink);line-height:1}
+.caps{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 18px;align-items:center}.caps button{font:inherit;color:var(--ink);cursor:pointer;min-height:36px}.caps button[aria-pressed=false]{opacity:.45}.caps i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}.caps span,.caps button{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:.9rem}.caps b{margin-left:4px}
+.cl .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+</style>
+<section class="band" id="auctions">
+  <div class="wrap">
+    <h2>Auction clearance rates</h2>
+    <p class="lede" id="clLede">Weekend preliminary results from Cotality. Around 60% is a balanced market; below 50% means buyers have the upper hand. Each result feeds the index on the Monday it's reported.</p>
+    <div class="cl num" id="cl"></div>
+    <div class="caps num" id="caps"></div>
+    <div class="chart"><div class="fig" id="clrFig" style="min-height:300px"><svg id="clr" role="img" aria-label="Auction clearance rate history"></svg><div class="tip" id="ctip"></div></div></div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.step h3{font-size:1.15rem;margin-bottom:8px}
+.step p{margin:0;color:var(--ink);font-size:.95rem}
+table.w{border-collapse:collapse;margin-top:10px;font-size:.92rem;width:100%}
+table.w td{padding:4px 0;border-bottom:1px solid var(--line)}
+table.w td+td{text-align:right}
+code{background:var(--card2);border-radius:6px;padding:1px 6px;font-size:.88em}
+</style>
+<section class="band" id="method">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lede">Every weekday morning we read Australia's property coverage (news.com.au, the AFR, ABC, breakfast TV, Domain, Cotality and more) and score each story that affects buying or selling.</p>
+    <div class="steps">
+      <div class="step"><h3>1. Score the news</h3><p>Each story is rated good or bad for confidence, then weighted by how much it matters. Bad news counts 1.5 times as much as good, because fear moves markets faster than confidence rebuilds.</p>
+        <table class="w num"><tr><td>Major (RBA, national prices, policy)</td><td style="color:var(--fear)">−9 / <span style="color:var(--greed)">+6</span></td></tr><tr><td>Normal (monthly data, lending, rents)</td><td style="color:var(--fear)">−6 / <span style="color:var(--greed)">+4</span></td></tr><tr><td>Minor (commentary, local stories)</td><td style="color:var(--fear)">−3 / <span style="color:var(--greed)">+2</span></td></tr></table></div>
+      <div class="step"><h3>2. Add the auctions</h3><p>The day's reading starts at <code>50 + the day's points</code>. On Mondays, the weekend clearance rate joins in at a 20% share: 60% clearance reads as neutral, 50% reads as 25 and 70% reads as 75.</p></div>
+      <div class="step"><h3>3. Roll it forward</h3><p>The index is <code>70% yesterday + 30% today</code>, so it tracks the mood over weeks, not one news cycle. Weekends and holidays carry it forward unchanged. It started at 50 on 1 July 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card p{margin:0 0 8px}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:.88rem}
+</style>
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>Why we built it</h2>
+      <p class="lede">Headlines shape how buyers and sellers feel long before the price data catches up. This index puts a number on that mood, openly scored, so anyone can see whether the market is running on fear or greed and how that's changing.</p>
+      <p class="lede">Every state gets its own reading, built from national news plus that state's stories and its capital city's auction results.</p>
+    </div>
+    <div class="card">
+      <p style="color:var(--muted);font-size:.9rem;margin:0 0 10px">Created by</p>
+      <img src="/kebox-logo.png" alt="KeBox" width="220" height="64" style="display:block;width:220px;max-width:100%;height:auto">
+      <p style="color:var(--muted);margin:10px 0 0">Your property dashboard.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>The Property Fear &amp; Greed Index is a media sentiment indicator based on published news and auction results. It is not a market forecast, valuation or financial advice. Speak to a licensed professional before making property or financial decisions.</p>
+    <p id="foot" class="num">Data runs 1 Jul to Friday 4 December 2026 · 103 trading days · 411 stories scored.</p>
+    <p>fearandgreed.property</p>
+  </div>
+</footer>
+
+<script>
+{
+const CFG={pts:{neg:-3,pos:2},w:{major:3,normal:2,minor:1},start:50,today:.3,
+  bands:[{max:20,l:"Extreme fear",c:"var(--xfear)"},{max:39,l:"Fear",c:"var(--fear)"},{max:60,l:"Neutral",c:"var(--neutral)"},{max:79,l:"Greed",c:"var(--greed)"},{max:100,l:"Extreme greed",c:"var(--xgreed)"}]};
+const REG={au:{n:"Australia",cap:null},nsw:{n:"NSW",s:"NSW",cap:"Sydney"},vic:{n:"Victoria",s:"VIC",cap:"Melbourne"},qld:{n:"Queensland",s:"QLD",cap:"Brisbane"},wa:{n:"WA",s:"WA",cap:"Perth"},sa:{n:"SA",s:"SA",cap:"Adelaide"},tas:{n:"Tasmania",s:"TAS",cap:"Hobart"},act:{n:"ACT",s:"ACT",cap:"Canberra"},nt:{n:"NT",s:"NT",cap:"Darwin"}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const band=v=>CFG.bands.find(b=>Math.round(v)<=b.max)||CFG.bands[4];
+const dt=d=>new Date(d+"T12:00:00");
+const fDate=d=>dt(d).toLocaleDateString("en-AU",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const fShort=d=>dt(d).toLocaleDateString("en-AU",{day:"numeric",month:"short"});
+const fDay=d=>dt(d).toLocaleDateString("en-AU",{weekday:"short",day:"numeric",month:"short"});
+const r1=v=>Math.round(v*10)/10;
+const sgn=v=>{v=r1(v);return v>0?"+"+v:v<0?"−"+Math.abs(v):"0"};
+const basePts=a=>(CFG.w[a.impact]||2)*(a.sentiment==="pos"?2:-3);
+const geoW=(a,rk)=>{const r=REG[rk];if(!r.s)return 1;const g=a.geo||{};if(!g.level||g.level==="national")return 1;return g.state===r.s?1.5:.5};
+const ptsOf=(a,rk)=>basePts(a)*geoW(a,rk);
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:null;
+const capRate=(sig,cap)=>{if(!sig)return null;if(!cap)return sig.clearanceRate??null;const c=sig.clearanceCities&&sig.clearanceCities[cap];if(c!=null)return +c;if(cap==="Brisbane"&&sig.clearanceBrisbane!=null)return +sig.clearanceBrisbane;return null};
+let days=[],H=[],ALL={},AUC=[],region="au";
+const weekFor=date=>{let best=null;for(const a of AUC){const gap=(dt(date)-dt(a.week))/864e5;if(gap>=0&&gap<=8&&(!best||a.week>best.week))best=a}return best};
+
+function build(rk){
+  let prev=CFG.start;const cap=REG[rk].cap;
+  return days.map(d=>{
+    const arts=d.articles||[],score=r1(arts.reduce((s,a)=>s+ptsOf(a,rk),0));
+    const news=arts.length?clamp(CFG.start+score,0,100):null;
+    const nat=capRate(d.signals,null),wk=nat!=null&&cap?weekFor(d.date):null,own=wk&&wk.cities[cap]!=null?wk.cities[cap]:(nat!=null?capRate(d.signals,cap):null),cr=own??nat;
+    const ci=cr==null?null:clamp((cr-40)*2.5,0,100);
+    let sum=0,w=0;if(news!=null){sum+=news;w+=1}if(ci!=null){sum+=ci*.25;w+=.25}
+    const comp=w?sum/w:null,exact=comp==null?prev:clamp(prev*(1-CFG.today)+comp*CFG.today,0,100);
+    const r={date:d.date,day:d,score,neg:arts.filter(a=>a.sentiment!=="pos").length,pos:arts.filter(a=>a.sentiment==="pos").length,news,cr,own,exact,idx:Math.round(exact),prev:Math.round(prev),prevExact:prev};
+    prev=exact;return r;
+  });
+}
+const avg=rows=>rows.reduce((s,x)=>s+x.exact,0)/rows.length;
+
+function hero(){
+  const R=REG[region],r=H[H.length-1],b=band(r.exact),pulse=$(".pulse");
+  pulse.style.setProperty("--kc",b.c);pulse.style.setProperty("--bc",b.c);
+  $("#eyebrow").textContent="Market pulse · "+R.n;
+  $("#mood").textContent=b.l;$("#mood").style.color=b.c;$("#reading").textContent=r.idx;
+  requestAnimationFrame(()=>{$("#knob").style.left=r.exact+"%"});
+  $("#headline").textContent=`${{au:"Australian",nsw:"New South Wales",vic:"Victoria",qld:"Queensland",wa:"Western Australia",sa:"South Australia",tas:"Tasmania",act:"Canberra",nt:"Northern Territory"}[region]} property sentiment is in ${b.l.toLowerCase()}`;
+  $("#asof").textContent=`Latest reading ${fDate(r.date)}, from ${r.neg+r.pos} stories scored that morning.`;
+  const ch=r.idx-r.prev,move=ch===0?`Unchanged at ${r.idx}.`:`${ch<0?"Down":"Up"} ${Math.abs(ch)} from ${r.prev}.`;
+  const pull=r.news==null?"":r.news<r.prevExact-.5?" The latest news pulled sentiment lower.":r.news>r.prevExact+.5?" The latest news lifted sentiment.":" The latest news was in line with recent mood.";
+  $("#note").textContent=move+pull;
+  const back=n=>H[Math.max(0,H.length-1-n)],a=avg(H);
+  const at=(lbl,row)=>{const bb=band(row.exact);return `<div><small>${lbl}</small><b style="color:${bb.c}">${row.idx}</b><em style="color:${bb.c}">${bb.l}</em></div>`};
+  $("#hist").innerHTML=at("Previous day",back(1))+at("1 week ago",back(5))+at("1 month ago",back(21))+at("Average since "+fShort(H[0].date),{exact:a,idx:Math.round(a)});
+  $("#foot").textContent=`Data runs ${fShort(H[0].date)} to ${fDate(r.date)} · ${H.length} trading days · ${days.reduce((s,d)=>s+(d.articles||[]).length,0)} stories scored.`;
+}
+
+function states(){
+  $("#sgrid").innerHTML=Object.entries(REG).map(([k,R])=>{const h=ALL[k],r=h[h.length-1],b=band(r.exact),ch=r.idx-h[Math.max(0,h.length-6)].idx;
+    return `<a class="st" href="${k==="au"?"/":"/"+k+"/"}"${k===region?' aria-current="page"':""}><small>${esc(R.n)}</small><b style="color:${b.c}">${r.idx}</b><em style="color:${b.c}">${b.l}</em><small>Week ${ch===0?"flat":(ch>0?"▲ ":"▼ ")+Math.abs(ch)}</small><i><span style="width:${r.exact}%;background:${b.c}"></span></i></a>`}).join("");
+  const R=REG[region];
+  if(region==="au"){$("#snote").textContent="Showing the national index. Pick a state to see its own reading.";return}
+  const since=H[Math.max(0,H.length-22)].date,n=days.filter(d=>d.date>=since).reduce((s,d)=>s+(d.articles||[]).filter(a=>a.geo&&a.geo.state===R.s&&a.geo.level!=="national").length,0);
+  const caps=days.filter(d=>capRate(d.signals,R.cap)!=null).length;
+  $("#snote").textContent=`Showing ${R.n}: ${n} ${R.s} ${n===1?"story":"stories"} in the past month on top of national news, and ${caps?`${caps} ${R.cap} auction ${caps===1?"result":"results"} so far`:`no ${R.cap} auction results yet (it uses the combined capitals rate until there are)`}. State coverage was widened in December 2026, so state readings will separate more from the national one over time.`;
+}
+
+let range=90,pts=[];
+function line(){
+  const svg=$("#line"),W=svg.clientWidth,Ht=svg.clientHeight;if(!W)return;
+  const rows=range?H.slice(-Math.round(range*5/7)):H,small=W<520,L=small?28:36,R=14,T=14,B=30;
+  const x=i=>L+(rows.length<2?0:i/(rows.length-1))*(W-L-R),y=v=>T+(Ht-T-B)*(1-v/100);
+  let h="";
+  CFG.bands.forEach((b,i)=>{const lo=i?CFG.bands[i-1].max:0;h+=`<rect x="${L}" y="${y(b.max)}" width="${W-L-R}" height="${y(lo)-y(b.max)}" fill="${b.c}" opacity=".09"/>`});
+  [0,20,40,60,80,100].forEach(v=>{h+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--muted)">${v}</text>`});
+  const step=Math.max(1,Math.ceil(rows.length/(small?4:8)));
+  rows.forEach((r,i)=>{if(i%step===0&&(rows.length-1-i>=step/2||i===0))h+=`<text x="${x(i)}" y="${Ht-8}" text-anchor="${i===0?"start":"middle"}" font-size="11" fill="var(--muted)">${fShort(r.date)}</text>`});h+=`<text x="${x(rows.length-1)}" y="${Ht-8}" text-anchor="end" font-size="11" fill="var(--muted)">${fShort(rows[rows.length-1].date)}</text>`;
+  if(region!=="au"){const au=ALL.au.slice(-rows.length);h+=`<polyline points="${au.map((r,i)=>x(i)+","+y(r.exact)).join(" ")}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 4"/>`;if(!small)h+=`<text x="${x(rows.length-1)-6}" y="${y(au[au.length-1].exact)-10}" text-anchor="end" font-size="11" fill="var(--muted)">Australia</text>`}
+  h+=`<polyline points="${rows.map((r,i)=>x(i)+","+y(r.exact)).join(" ")}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round" opacity=".75"/>`;
+  pts=rows.map((r,i)=>({x:x(i),y:y(r.exact),r}));
+  const rad=rows.length>80?2.5:4;
+  pts.forEach(p=>{h+=`<circle cx="${p.x}" cy="${p.y}" r="${rad}" fill="${band(p.r.exact).c}" stroke="var(--card)" stroke-width="1.5"/>`});
+  const lp=pts[pts.length-1];
+  h+=`<circle cx="${lp.x}" cy="${lp.y}" r="7" fill="${band(lp.r.exact).c}" stroke="var(--ink)" stroke-width="2"/>`;
+  h+=`<line id="xh" x1="0" x2="0" y1="${T}" y2="${Ht-B}" stroke="var(--ink)" stroke-dasharray="3 4" opacity="0"/>`;
+  svg.innerHTML=h;
+  const d=Math.round(rows[rows.length-1].exact)-Math.round(rows[0].exact),nm=region==="au"?"":REG[region].n+", ";
+  $("#trendTitle").textContent=range===0?`${nm}since July: ${d===0?"flat":(d<0?"down ":"up ")+Math.abs(d)+" points"}`:`${nm}past ${range===30?"month":"three months"}: ${d===0?"flat":(d<0?"down ":"up ")+Math.abs(d)+" points"}`.replace(/^./,c=>c.toUpperCase());
+}
+function hover(ev){
+  if(!pts.length)return;const svg=$("#line"),rc=svg.getBoundingClientRect(),sx=ev.clientX-rc.left;
+  let best=pts[0];for(const p of pts)if(Math.abs(p.x-sx)<Math.abs(best.x-sx))best=p;
+  const xh=$("#xh");xh.setAttribute("x1",best.x);xh.setAttribute("x2",best.x);xh.setAttribute("opacity",".5");
+  const r=best.r,b=band(r.exact),tip=$("#tip");
+  tip.innerHTML=`<span class="m">${esc(fDay(r.date))}</span><br><b style="color:${b.c};font-size:1.1rem">${r.idx}</b> ${esc(b.l)}<br><span class="m">News ${sgn(r.score)} · ${r.neg} bad, ${r.pos} good${r.cr!=null?` · clearance ${r.cr}%`:""}</span>`;
+  tip.style.opacity=1;const tw=tip.offsetWidth;tip.style.left=clamp(best.x-tw/2,0,rc.width-tw)+"px";tip.style.top=Math.max(0,best.y-78)+"px";
+}
+
+function arts(date){
+  const r=H.find(x=>x.date===date);if(!r)return;const R=REG[region];
+  $("#tally").innerHTML=`<span><b>${r.neg}</b> bad</span><span><b>${r.pos}</b> good</span><span>${region==="au"?"Daily":R.s} news score <b style="color:${r.score<0?"var(--fear)":"var(--greed)"}">${sgn(r.score)}</b></span><span>Index that day <b style="color:${band(r.exact).c}">${r.idx}</b></span>`;
+  const list=[...(r.day.articles||[])].sort((a,b)=>Math.abs(ptsOf(b,region))-Math.abs(ptsOf(a,region)));
+  $("#arts").innerHTML=list.map(a=>{const p=ptsOf(a,region),u=safeUrl(a.url),g=a.geo||{},gl=g.level&&g.level!=="national"?(g.place||g.city||g.state||""):"",mine=R.s&&g.state===R.s&&g.level!=="national";
+    return `<li><div class="pts ${p<0?"neg":"pos"} num">${sgn(p)}<small>${esc({major:"Major",normal:"Normal",minor:"Minor"}[a.impact]||"Normal")}</small></div><div>${u?`<a href="${esc(u)}" rel="noopener" target="_blank">${esc(a.title)}</a>`:`<b>${esc(a.title)}</b>`}${gl?`<span class="geo"${mine?' style="border-color:var(--accent);color:var(--accent)"':""}>${esc(gl)}</span>`:""}<p>${esc(a.summary)}</p><div class="src">${esc(a.source)}</div></div></li>`}).join("")||`<li><div></div><p>No stories were scored that day.</p></li>`;
+}
+
+const CITY={Sydney:"#1F6FB5",Melbourne:"#7A3FB8",Brisbane:"#E4002B",Adelaide:"#E8822A",Perth:"#15957A",Canberra:"#A57A1A"};
+let focus=null,cpts=[];
+function clr(){
+  const R=REG[region],au=region==="au",cap=R.cap||"Brisbane";
+  const rows=AUC.map(a=>({date:a.week,c:a.combined,k:a.cities[cap]??null,a}));
+  if(!rows.length){$("#auctions").hidden=true;return}
+  const l=rows[rows.length-1],p=rows[rows.length-2],lk=[...rows].reverse().find(r=>r.k!=null);
+  const chg=(a,b)=>a==null||b==null?"":` <span style="font-size:.85rem">${a>=b?"up":"down"} ${Math.abs(a-b).toFixed(1)} pts</span>`;
+  const kn=rows.filter(r=>r.k!=null).length;
+  $("#cl").innerHTML=`<span><span class="sw" style="background:var(--cap)"></span>Combined capitals <b>${esc(l.c)}%</b>${chg(l.c,p&&p.c)}</span>`+(au?"":lk?`<span><span class="sw" style="background:${CITY[cap]||"var(--bne)"}"></span>${esc(cap)} <b>${esc(lk.k)}%</b>${lk===l?chg(l.k,p&&p.k):` <span style="font-size:.85rem">weekend of ${esc(fShort(lk.date))}</span>`}</span>`:`<span>${esc(cap)}: too few auctions for Cotality to report a rate</span>`)+`<span>Week ending ${esc(fShort(l.date))}</span>`;
+  $("#clLede").textContent=`Weekend preliminary results from Cotality, ${fShort(rows[0].date)} to ${fShort(l.date)}. Around 60% is a balanced market; below 50% means buyers have the upper hand.`+(au?" Tap a city to highlight it. Hobart and Darwin rarely hold enough auctions for a rate.":kn<rows.length?` ${cap} has a rate for ${kn} of ${rows.length} weekends; Cotality skips weeks with fewer than 10 results.`:"");
+  const cc=l.a.cities||{},cities=Object.keys(CITY);
+  if(au){
+    $("#caps").innerHTML=cities.map(k=>{const v=cc[k];return `<button data-c="${k}" aria-pressed="${!focus||focus===k}"><i style="background:${CITY[k]}"></i>${esc(k)}${v!=null?` <b style="color:${v<50?"var(--fear)":v>60?"var(--xgreed)":"var(--neutral)"}">${esc(v)}%</b>`:` <b style="color:var(--muted)">n.a.</b>`}</button>`}).join("");
+    document.querySelectorAll(".caps button").forEach(b=>b.addEventListener("click",()=>{focus=focus===b.dataset.c?null:b.dataset.c;clr()}));
+  }else{
+    $("#caps").innerHTML=`<span style="background:none;border:0;padding-left:0;color:var(--muted)">Latest weekend:</span>`+Object.entries(cc).map(([k,v])=>`<span${k===cap?' style="border-color:var(--accent)"':""}>${esc(k)} <b style="color:${v<50?"var(--fear)":v>60?"var(--xgreed)":"var(--neutral)"}">${esc(v)}%</b></span>`).join("");
+  }
+  const svg=$("#clr"),W=svg.clientWidth,Ht=svg.clientHeight;if(!W)return;
+  const small=W<520,L=small?32:40,Rr=14,T=14,B=30,x=i=>L+(rows.length<2?0:i/(rows.length-1))*(W-L-Rr),y=v=>T+(Ht-T-B)*(1-v/80);
+  let h=`<rect x="${L}" y="${y(80)}" width="${W-L-Rr}" height="${y(60)-y(80)}" fill="var(--greed)" opacity=".06"/><rect x="${L}" y="${y(50)}" width="${W-L-Rr}" height="${y(0)-y(50)}" fill="var(--fear)" opacity=".06"/>`;
+  [0,20,40,60,80].forEach(v=>{h+=`<line x1="${L}" x2="${W-Rr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--muted)">${v}%</text>`});
+  if(!small)h+=`<text x="${W-Rr-4}" y="${y(80)+14}" text-anchor="end" font-size="11" fill="var(--xgreed)">Sellers' market</text><text x="${W-Rr-4}" y="${y(0)-6}" text-anchor="end" font-size="11" fill="var(--fear)">Buyers' market</text>`;
+  const step=Math.max(1,Math.ceil(rows.length/(small?4:8)));
+  rows.forEach((r,i)=>{if(i%step===0&&(rows.length-1-i>=step/2||i===0))h+=`<text x="${x(i)}" y="${Ht-8}" text-anchor="${i===0?"start":"middle"}" font-size="11" fill="var(--muted)">${fShort(r.date)}</text>`});h+=`<text x="${x(rows.length-1)}" y="${Ht-8}" text-anchor="end" font-size="11" fill="var(--muted)">${fShort(rows[rows.length-1].date)}</text>`;
+  const ser=(get,c,wd,op,lbl)=>{const ps=rows.map((r,i)=>{const v=get(r);return v!=null?[x(i),y(v)]:null}).filter(Boolean);if(!ps.length)return;
+    h+=`<g opacity="${op}"><polyline points="${ps.map(p=>p.join(",")).join(" ")}" fill="none" stroke="${c}" stroke-width="${wd}" stroke-linejoin="round"/>`+ps.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="${wd>2?3.5:2.5}" fill="${c}"/>`).join("")+`</g>`;
+    if(lbl&&!small){const e=ps[ps.length-1];h+=`<text x="${e[0]-8}" y="${e[1]-10}" text-anchor="end" font-size="11" font-weight="600" fill="${c}">${esc(lbl)}</text>`}};
+  if(au){
+    cities.filter(k=>k!==focus).forEach(k=>ser(r=>r.a.cities[k],CITY[k],1.8,focus?.15:.9));
+    ser(r=>r.c,"var(--cap)",3,focus?.35:1,"Combined");
+    if(focus)ser(r=>r.a.cities[focus],CITY[focus],3,1,focus);
+  }else{ser(r=>r.c,"var(--cap)",2.5,1,"Combined");ser(r=>r.k,CITY[cap]||"var(--bne)",2.5,1,cap)}
+  h+=`<line id="cxh" x1="0" x2="0" y1="${T}" y2="${Ht-B}" stroke="var(--ink)" stroke-dasharray="3 4" opacity="0"/>`;
+  svg.innerHTML=h;cpts=rows.map((r,i)=>({x:x(i),r}));
+}
+function chover(ev){
+  if(!cpts.length)return;const svg=$("#clr"),rc=svg.getBoundingClientRect(),sx=ev.clientX-rc.left;
+  let best=cpts[0];for(const p of cpts)if(Math.abs(p.x-sx)<Math.abs(best.x-sx))best=p;
+  const xh=$("#cxh");xh.setAttribute("x1",best.x);xh.setAttribute("x2",best.x);xh.setAttribute("opacity",".5");
+  const a=best.r.a,cap=REG[region].cap,list=region==="au"?Object.keys(CITY):(cap&&CITY[cap]?[cap]:[]),tip=$("#ctip");
+  tip.innerHTML=`<span class="m">Week ending ${esc(fShort(a.week))}</span><br><b>Combined ${esc(a.combined)}%</b>`+list.map(k=>`<br><span style="color:${CITY[k]}">●</span> ${esc(k)} ${a.cities[k]!=null?esc(a.cities[k])+"%":'<span class="m">n.a.</span>'}`).join("");
+  tip.style.opacity=1;const tw=tip.offsetWidth;tip.style.left=clamp(best.x+14,0,rc.width-tw)+"px";if(best.x+14+tw>rc.width)tip.style.left=Math.max(0,best.x-tw-14)+"px";tip.style.top="10px";
+}
+
+function setRegion(k){
+  region=REG[k]?k:"au";H=ALL[region];
+  hero();states();line();clr();
+  const pick=$("#daypick"),cur=pick.value;pick.innerHTML=[...H].reverse().map(r=>`<option value="${esc(r.date)}">${esc(fDay(r.date))} · ${r.neg+r.pos} stories</option>`).join("");
+  if(cur&&H.some(r=>r.date===cur))pick.value=cur;arts(pick.value||H[H.length-1].date);
+}
+function render(){
+  days.sort((a,b)=>a.date<b.date?-1:1);if(!days.length)return;
+  for(const k in REG)ALL[k]=build(k);
+  setRegion(REG[document.documentElement.dataset.region]?document.documentElement.dataset.region:"au");
+}
+
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{range=+b.dataset.r;document.querySelectorAll(".tabs button").forEach(o=>o.setAttribute("aria-pressed",o===b));line()}));
+$("#daypick").addEventListener("change",e=>arts(e.target.value));
+$("#lineFig").addEventListener("pointermove",hover);
+$("#lineFig").addEventListener("pointerleave",()=>{$("#tip").style.opacity=0;const xh=$("#xh");if(xh)xh.setAttribute("opacity","0")});
+{const h=location.hash.slice(1);if(REG[h]&&h!=="au")location.replace("/"+h+"/")}
+$("#clrFig").addEventListener("pointermove",chover);$("#clrFig").addEventListener("pointerleave",()=>{$("#ctip").style.opacity=0;const xh=$("#cxh");if(xh)xh.setAttribute("opacity","0")});
+const ro=new ResizeObserver(()=>{if(H.length){line();clr()}});ro.observe($("#lineFig"));ro.observe($("#clrFig"));
+
+fetch("/data.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(j=>{days=Array.isArray(j)?j:(j.days||[]);AUC=(j.auctions||[]).slice().sort((a,b)=>a.week<b.week?-1:1);render()})
+  .catch(()=>{$("#mood").textContent="Data unavailable";$("#note").textContent="Couldn't load today's reading. Please refresh in a moment."});
+}
+</script>
+</body>
+</html>
