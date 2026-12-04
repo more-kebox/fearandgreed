@@ -5,4 +5,4 @@ A daily read on Australian property market sentiment, scored from the news that 
 - `index.html` — the website
 - `data.json` — the daily data feed (updated each weekday morning)
 
-Created by Hendlay Real Estate.
+Created by KeBox. Your property dashboard.
