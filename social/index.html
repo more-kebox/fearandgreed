@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Today's post pack · Property Fear &amp; Greed</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working tool for whoever checks the day's posts. IDEA: a printed run sheet. PICTURE: the post images themselves.
+   COLOUR: the site's white, charcoal and red. TYPE: Inter Tight + Inter. LAYOUT: one column of post cards, image then caption. */
+:root{--bg:#F5F6F8;--card:#fff;--ink:#2B3440;--muted:#626C78;--line:#E1E4E9;--accent:#E4002B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+h1{font:800 clamp(1.6rem,5vw,2.2rem)/1.1 "Inter Tight",Inter,sans-serif;margin:0}
+.sub{color:var(--muted);margin:6px 0 24px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 20px}
+.post h2{font:700 1.15rem/1.2 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
+.post img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.post img.story{max-width:340px;margin:0 auto}
+label{display:block;font-weight:600;font-size:.85rem;color:var(--muted);margin:14px 0 4px}
+textarea{width:100%;font:16px/1.45 Inter,sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+button,a.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hold{background:#FFF1F1;border:1px solid #F3B5B5;color:#9C1C1C;border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.note{color:var(--muted);font-size:.9rem}
+:focus-visible{outline:3px solid #F0AE2E;outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Today's post pack</h1>
+  <p class="sub" id="sub">Loading…</p>
+  <div id="posts"></div>
+  <p class="note">Made each weekday morning by the daily scan. Images: tap and hold to save on a phone, or use Open image. This page is not listed on Google.</p>
+</main>
+<script>
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const copy=async(t,b)=>{try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent="Copied";setTimeout(()=>b.textContent=o,1500)}catch(e){b.textContent="Select and copy instead"}};
+fetch("today.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(p=>{
+  const d=new Date(p.date+"T12:00:00").toLocaleDateString("en-AU",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  document.getElementById("title").textContent="Post pack for "+d;
+  document.getElementById("sub").textContent=`Australia ${p.reading}/100, ${p.band}. ${p.posts.length} post${p.posts.length===1?"":"s"} today.`+(p.captions_written?"":" Captions are still the plain drafts.");
+  document.getElementById("posts").innerHTML=p.posts.map((x,i)=>`<section class="post">
+    <h2>${esc(x.label)}</h2>
+    ${x.hold?`<div class="hold">On hold: ${esc(x.hold_reason||"check before posting")}</div>`:""}
+    <img class="${x.kind==="story"?"story":""}" src="${esc(x.image)}?${esc(p.date)}" alt="${esc(x.alt||x.label)}" loading="lazy">
+    <div class="row"><a class="btn" href="${esc(x.image)}" target="_blank" rel="noopener">Open image</a></div>
+    <label for="c${i}">Caption</label><textarea id="c${i}" rows="${x.kind==="story"?3:8}">${esc(x.caption)}</textarea>
+    <div class="row"><button class="main" data-t="c${i}" data-h="h${i}">Copy caption + hashtags</button></div>
+    <label for="h${i}">Hashtags</label><textarea id="h${i}" rows="2">${esc(x.hashtags)}</textarea>
+    ${x.sticker?`<label>Story sticker</label><p style="margin:0">${esc(x.sticker)}</p>`:""}
+    ${x.alt?`<label>Alt text</label><p class="note" style="margin:0">${esc(x.alt)}</p>`:""}
+  </section>`).join("");
+  document.querySelectorAll("button[data-t]").forEach(b=>b.addEventListener("click",()=>{const c=document.getElementById(b.dataset.t).value.trim(),h=document.getElementById(b.dataset.h).value.trim();copy(h?c+"\n\n"+h:c,b)}));
+}).catch(()=>{document.getElementById("sub").textContent="No post pack yet today. Check back after 10am."});
+}
+</script>
+</body>
+</html>

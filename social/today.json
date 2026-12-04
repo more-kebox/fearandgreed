@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-04",
+ "weekday": "Friday",
+ "reading": 33,
+ "band": "Fear",
+ "states": {
+  "nsw": 35,
+  "vic": 35,
+  "qld": 32,
+  "wa": 35,
+  "sa": 34,
+  "tas": 35,
+  "act": 35,
+  "nt": 35
+ },
+ "captions_written": true,
+ "posts": [
+  {
+   "id": "story",
+   "kind": "story",
+   "label": "Instagram Story (every weekday)",
+   "image": "story-20261204.png",
+   "size": "1080x1920",
+   "facts": {
+    "date": "2026-12-04",
+    "reading": 33,
+    "band": "Fear",
+    "change_since_yesterday": 0,
+    "top_story": {
+     "summary": "Brisbane and Gold Coast areas top the nation for distressed listings, with Wynnum-Manly at 14.9% of listings flagged as urgent sales after five rate…",
+     "source": "Domain"
+    }
+   },
+   "caption": "Steady at 33 and still in fear. Brisbane and Gold Coast lead the country for urgent sales this week (via Domain).",
+   "hashtags": "#PropertyFearAndGreed #AustralianProperty #BrisbaneProperty #PropertyMarket #HousingMarket",
+   "alt": "Property Fear & Greed Story for Friday 4 December 2026: Australia reads 33 out of 100, Fear, unchanged since yesterday.",
+   "sticker": "Poll: \"Fear or greed in your suburb?\" (Fear / Greed)"
+  },
+  {
+   "id": "week",
+   "kind": "feed",
+   "label": "The Week in Fear & Greed (feed: Instagram, LinkedIn, Facebook)",
+   "image": "week-20261204.png",
+   "size": "1080x1350",
+   "facts": {
+    "week_ending": "2026-12-04",
+    "national_now": 33,
+    "national_week_ago": 37,
+    "band": "Fear",
+    "states_most_fearful_first": [
+     [
+      "Queensland",
+      32
+     ],
+     [
+      "South Australia",
+      34
+     ],
+     [
+      "New South Wales",
+      35
+     ],
+     [
+      "Victoria",
+      35
+     ],
+     [
+      "Western Australia",
+      35
+     ],
+     [
+      "Tasmania",
+      35
+     ],
+     [
+      "the ACT",
+      35
+     ],
+     [
+      "the Northern Territory",
+      35
+     ]
+    ]
+   },
+   "caption": "Four points lower in five days. Australian property sentiment slid from 37 to 33 this week, deeper into fear.\n\nWhat did it? A record 40-year price slide in the latest Cotality index, the RBA governor warning inflation is still uncomfortably high, and distressed listings climbing in Brisbane and on the Gold Coast.\n\nQueensland is now the most fearful state at 32. Every other state sits between 34 and 35.\n\nFor buyers, fearful weeks usually mean more room to negotiate. For sellers, pricing right matters more than ever.\n\nCheck your state at fearandgreed.property\n\nMedia sentiment, not financial advice.\nBy KeBox, your property dashboard.",
+   "hashtags": "#PropertyFearAndGreed #AustralianProperty #PropertyMarket #QueenslandProperty #PropertyInvestor #RealEstateAustralia #HousingMarket",
+   "alt": "Weekly wrap card: the Australian reading fell from 37 to 33 this week, Fear. States ranked most fearful first: Queensland 32, South Australia 34, then New South Wales, Victoria, Western Australia, Tasmania, the ACT and the Northern Territory at 35.",
+   "sticker": ""
+  }
+ ]
+}

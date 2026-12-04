@@ -327,7 +327,7 @@ def main():
         sm.append(f"  <url><loc>{u}</loc><lastmod>{last}</lastmod><changefreq>daily</changefreq><priority>{'1.0' if u == SITE + '/' else '0.8'}</priority></url>")
     sm.append("</urlset>")
     open(os.path.join(repo, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
-    open(os.path.join(repo, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /tools/\n\nSitemap: {SITE}/sitemap.xml\n")
+    open(os.path.join(repo, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /social/\n\nSitemap: {SITE}/sitemap.xml\n")
     og_image(repo, ALL)
     print("built", len(REG), "pages; latest", last, "; national", ALL["au"][-1]["idx"],
           "; states", {k: ALL[k][-1]["idx"] for k in REG if k != "au"})
