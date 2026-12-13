@@ -33,5 +33,19 @@
   "style": "The one stat",
   "hook": "Down 1 to 33 on RBA day.",
   "sticker": "link"
+ },
+ {
+  "date": "2026-12-14",
+  "post": "story",
+  "style": "Number first",
+  "hook": "33 and still in fear, up 1 since Friday.",
+  "sticker": "link"
+ },
+ {
+  "date": "2026-12-14",
+  "post": "auction",
+  "style": "Myth vs data",
+  "hook": "'Nobody's bidding anywhere.' Melbourne cleared 54.6% of its auctions on the weekend.",
+  "sticker": ""
  }
 ]

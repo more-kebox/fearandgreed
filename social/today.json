@@ -1,17 +1,17 @@
 {
- "date": "2026-12-08",
- "weekday": "Tuesday",
+ "date": "2026-12-14",
+ "weekday": "Monday",
  "reading": 33,
  "band": "Fear",
  "states": {
-  "nsw": 36,
-  "vic": 35,
+  "nsw": 33,
+  "vic": 36,
   "qld": 33,
   "wa": 34,
-  "sa": 35,
-  "tas": 36,
-  "act": 35,
-  "nt": 36
+  "sa": 34,
+  "tas": 34,
+  "act": 34,
+  "nt": 35
  },
  "captions_written": true,
  "posts": [
@@ -19,22 +19,46 @@
    "id": "story",
    "kind": "story",
    "label": "Instagram Story (every weekday)",
-   "image": "story-20261208.png",
+   "image": "story-20261214.png",
    "size": "1080x1920",
    "facts": {
-    "date": "2026-12-08",
+    "date": "2026-12-14",
     "reading": 33,
     "band": "Fear",
-    "change_since_yesterday": -1,
+    "change_since_yesterday": 1,
     "top_story": {
-     "summary": "ABC's year wrap: five hikes to 4.85%, values down 8.5% from peak, 1.82m borrowers possibly in stress and falls tipped into 2027.",
-     "source": "ABC News"
+     "summary": "Capital-city clearance rate edged up to 45.5% but stayed below half for a fifth straight weekend; Brisbane cleared just 24.3%.",
+     "source": "Bloomberg (Cotality data)"
     }
    },
-   "caption": "Down 1 to 33 on RBA day.\nThe ABC's year wrap: five hikes, values 8.5% off peak, and up to 1.82 million borrowers possibly in stress.",
-   "hashtags": "#PropertyFearAndGreed #InterestRates #RBA",
-   "alt": "Property Fear & Greed Story for Tuesday 8 December 2026: Australia reads 33 out of 100, Fear, down 1. Top story: ABC's 2026 wrap of five rate hikes, values 8.5% below peak and up to 1.82 million borrowers possibly in stress.",
+   "caption": "33 and still in fear, up 1 since Friday.\nMelbourne auctions held up best on the weekend (Cotality).",
+   "hashtags": "#PropertyFearAndGreed #AustralianProperty #AuctionResults #PropertyMarket #ClearanceRates",
+   "alt": "Story card showing the Property Fear & Greed reading at 33 out of 100, in the Fear band, up 1 point, with the top story: capital-city clearance rates stayed below half for a fifth weekend.",
    "sticker": "Link sticker: fearandgreed.property"
+  },
+  {
+   "id": "auction",
+   "kind": "feed",
+   "label": "Auction Monday (feed: Instagram, LinkedIn)",
+   "image": "auction-20261214.png",
+   "size": "1080x1350",
+   "facts": {
+    "weekend_ending": "2026-12-13",
+    "combined": 45.5,
+    "cities": {
+     "Brisbane": 24.3,
+     "Melbourne": 54.6,
+     "Sydney": 43.5
+    },
+    "previous_combined": 44.4,
+    "source": "Cotality"
+   },
+   "caption": "'Nobody's bidding anywhere.' Melbourne cleared 54.6% of its auctions on the weekend.\n\nAcross the capitals, 45.5% cleared, up from 44.4% the week before (Cotality preliminary). Still under half for a fifth weekend running.\n\nSydney came in at 43.5% and Brisbane at 24.3%.\n\nBuyers: plenty of homes passing in means room to negotiate. Sellers: realistic pricing is doing the heavy lifting.\n\nCheck your state at fearandgreed.property\nMedia sentiment, not financial advice.\nBy KeBox, your property dashboard.",
+   "hashtags": "#PropertyFearAndGreed #AuctionResults #ClearanceRates #MelbourneProperty #AustralianProperty #PropertyMarket",
+   "alt": "Auction Monday card: Cotality preliminary clearance rate of 45.5% across the capital cities for the weekend ending 13 December, up 1.1 points. Melbourne 54.6%, Sydney 43.5%, Brisbane 24.3%.",
+   "sticker": "",
+   "hold": true,
+   "hold_reason": "Image footer says Adelaide, Perth and Canberra had too few auctions, but their rates simply weren't found this run; the claim would be inaccurate."
   }
  ]
 }
