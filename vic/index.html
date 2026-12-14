@@ -178,6 +178,21 @@ ul.arts li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;paddin
 .arts p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
 .src{font-size:.85rem;color:var(--muted);margin-top:4px}
 .geo{display:inline-block;margin-left:8px;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:0 8px}
+.hl-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(24px,3vw,40px);align-items:start}
+.ads{display:flex;flex-direction:column;gap:18px}
+@media(max-width:960px){.hl-grid{grid-template-columns:minmax(0,1fr)}.ads{position:static;flex-direction:row;flex-wrap:wrap;justify-content:center}}
+.ad{width:300px;max-width:100%}
+.ad .lbl{display:block;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.ad .box{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;width:300px;max-width:100%;border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink)}
+.ad .box img{display:block;width:100%;height:100%;object-fit:cover}
+.ad.tall .box{height:600px}.ad.med .box{height:250px}
+.ad .ph{background:var(--card);border:1.5px dashed #C9CED6;padding:20px}
+.ad .ph b{font-family:"Inter Tight",sans-serif;font-size:1.25rem}
+.ad .ph span{font-size:.88rem;color:var(--muted);max-width:24ch}
+.ad .ph em{font-style:normal;font-size:.78rem;color:var(--muted)}
+.ad .ph:hover{border-color:var(--accent)}.ad .ph:hover b{color:var(--accent)}
+html[data-region="au"] .ad.st8{display:none}
+@media(max-width:960px){.ad.tall .box{height:250px}}
 </style>
 <section class="band" id="headlines">
   <div class="wrap">
@@ -185,10 +200,36 @@ ul.arts li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;paddin
       <div><h2>What moved the needle</h2><p class="lede" style="margin-bottom:0">Every story we scored, with the points it carried. Bad news costs more than good news earns.</p></div>
       <select id="daypick" aria-label="Choose a day"></select>
     </div>
-    <div class="tally num" id="tally"></div>
-    <ul class="arts" id="arts"></ul>
+    <div class="hl-grid">
+      <div>
+        <div class="tally num" id="tally"></div>
+        <ul class="arts" id="arts"></ul>
+      </div>
+      <aside class="ads" aria-label="Advertisements">
+        <div class="ad tall" data-slot="partner"><span class="lbl">Advertisement</span><a class="box ph" href="#"><b>Index partner</b><span>One business per category, top of every page, all states.</span><em>300 &times; 600</em></a></div>
+        <div class="ad med" data-slot="national"><span class="lbl">Advertisement</span><a class="box ph" href="#"><b>Advertise here</b><span>Reach buyers, sellers and investors checking the market.</span><em>300 &times; 250</em></a></div>
+        <div class="ad med st8" data-slot="state"><span class="lbl">Advertisement</span><a class="box ph" href="#"><b>Advertise here</b><span class="st8txt">Your business on this state's page.</span><em>300 &times; 250</em></a></div>
+      </aside>
+    </div>
   </div>
 </section>
+<script>
+/* SIDEBAR ADS. To place a live ad, fill in its entry: {img:"/ads/file.jpg", url:"https://...", alt:"Business name"}.
+   partner: one ad, every page. national: up to 3 ads, one picked at random each page view.
+   state: one ad per state page, keyed nsw, vic, qld, wa, sa, tas, act, nt. Empty = "Advertise here" placeholder. */
+(function(){
+const ADS={partner:null,national:[],state:{}};
+const CONTACT="mailto:advertise@fearandgreed.property?subject=Advertising%20on%20fearandgreed.property";
+const NAMES={nsw:"New South Wales",vic:"Victoria",qld:"Queensland",wa:"Western Australia",sa:"South Australia",tas:"Tasmania",act:"the ACT",nt:"the Northern Territory"};
+const rk=document.documentElement.dataset.region||"au";
+const pick={partner:ADS.partner,national:ADS.national.length?ADS.national[Math.floor(Math.random()*ADS.national.length)]:null,state:ADS.state[rk]||null};
+document.querySelectorAll(".ad[data-slot]").forEach(el=>{
+  const a=el.querySelector(".box"),ad=pick[el.dataset.slot];
+  if(ad&&ad.img&&/^https:\/\//.test(ad.url||"")){a.className="box";a.href=ad.url;a.target="_blank";a.rel="sponsored noopener";a.textContent="";const i=new Image();i.src=ad.img;i.alt=ad.alt||"Advertisement";i.loading="lazy";a.appendChild(i)}
+  else{a.href=CONTACT;if(el.dataset.slot==="state"&&NAMES[rk])el.querySelector(".st8txt").textContent=`Reach people following the ${NAMES[rk]} market. One business per category.`}
+});
+})();
+</script>
 
 <style>
 .cl{display:flex;gap:10px 28px;flex-wrap:wrap;align-items:baseline;margin:4px 0 18px;color:var(--muted)}
