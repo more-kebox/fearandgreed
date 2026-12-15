@@ -1,16 +1,16 @@
 {
- "date": "2026-12-15",
- "weekday": "Tuesday",
- "reading": 37,
+ "date": "2026-12-16",
+ "weekday": "Wednesday",
+ "reading": 34,
  "band": "Fear",
  "states": {
-  "nsw": 36,
-  "vic": 39,
-  "qld": 38,
-  "wa": 38,
-  "sa": 38,
-  "tas": 38,
-  "act": 38,
+  "nsw": 37,
+  "vic": 38,
+  "qld": 35,
+  "wa": 35,
+  "sa": 37,
+  "tas": 37,
+  "act": 36,
   "nt": 38
  },
  "captions_written": true,
@@ -19,22 +19,49 @@
    "id": "story",
    "kind": "story",
    "label": "Instagram Story (every weekday)",
-   "image": "story-20261215.png",
+   "image": "story-20261216.png",
    "size": "1080x1920",
    "facts": {
-    "date": "2026-12-15",
-    "reading": 37,
+    "date": "2026-12-16",
+    "reading": 34,
     "band": "Fear",
-    "change_since_yesterday": 4,
+    "change_since_yesterday": -3,
     "top_story": {
-     "summary": "Listings are up about 50% a year in Brisbane, Perth and Adelaide and homes take twice as long to sell, handing buyers leverage.",
-     "source": "Australian Broker (realestate.com.au data)"
+     "summary": "Cotality: housing stock value fell from $12.2tn to $11.7tn in the year to November, with national values down 5.8%; Darwin the only capital up.",
+     "source": "ABC News (Cotality data)"
     }
    },
-   "caption": "Is the mood turning? Up 4 to 37, but still in fear.\nA consumer confidence bounce and NAB's earlier rate-cut call lifted the headlines today.",
-   "hashtags": "#PropertyFearAndGreed #AustralianProperty #HousingMarket #InterestRates #PropertyMarket",
-   "alt": "Property Fear and Greed Story for 15 December 2026: the national reading is 37 out of 100, Fear, up 4 since yesterday. Top story: listings up about 50% a year in Brisbane, Perth and Adelaide.",
-   "sticker": "Poll: \"Buy now or wait?\""
+   "caption": "$500 billion. That's the value Aussie homes shed in a year, on Cotality figures via ABC.\nSentiment slips 3 to 34, still in fear.",
+   "hashtags": "#PropertyFearAndGreed #AusProperty #HousingMarket #PropertyMarket #PropertyInvestor",
+   "alt": "Story card: the Property Fear & Greed Index for Australia is 34 out of 100, in Fear, down 3 since yesterday. What moved it: Cotality says housing stock value fell from $12.2 trillion to $11.7 trillion in the year to November, with values down 5.8%.",
+   "sticker": "Link sticker: fearandgreed.property (\"Check your state\")"
+  },
+  {
+   "id": "moved",
+   "kind": "feed",
+   "label": "The Story That Moved It (feed: Instagram, LinkedIn)",
+   "image": "moved-20261216.png",
+   "size": "1080x1350",
+   "facts": {
+    "week": {
+     "neg": 27,
+     "pos": 11,
+     "net": -80.0
+    },
+    "date": "2026-12-10",
+    "summary": "Cotality: national values down 6.4% over the year, likely to end 2026 down 7%+, with falls tipped to run through the first half of 2027.",
+    "source": "Real Estate Business (Cotality Best of the Best)",
+    "points": -6,
+    "impact": "normal",
+    "before": 36.58819810436772,
+    "after": 33.1117386730574,
+    "title": "From boom to downturn: What happened to property in 2026 and what's next?",
+    "url": "https://www.realestatebusiness.com.au/industry/32837-from-boom-to-downturn-what-happened-to-property-in-2026-and-whats-next"
+   },
+   "caption": "One Cotality review took the mood from 37 to 33 in a single day.\nOn 10 December its year-in-review (via Real Estate Business) had national values down 6.4% over the year, with falls tipped to run into the first half of 2027.\nAcross the week, bad news outnumbered good 27 to 11. Today the index sits at 34, still in fear.\nBuyers: more homes for sale and fewer rivals. Sellers: buyers have time and choice on their side.\nCheck your state at fearandgreed.property\nMedia sentiment, not financial advice.\nBy KeBox, your property dashboard.",
+   "hashtags": "#PropertyFearAndGreed #AustralianProperty #HousingMarket #PropertyMarket #RealEstateAustralia #FirstHomeBuyer",
+   "alt": "Card titled The story that moved the market: on Thursday 10 December, Cotality's review showing national values down 6.4% over the year cost the index 6 points. This week's news: 27 bad stories, 11 good, net minus 80 points.",
+   "sticker": ""
   }
  ]
 }

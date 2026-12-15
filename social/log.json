@@ -54,5 +54,19 @@
   "style": "Question",
   "hook": "Is the mood turning? Up 4 to 37, but still in fear.",
   "sticker": "poll"
+ },
+ {
+  "date": "2026-12-16",
+  "post": "story",
+  "style": "The one stat",
+  "hook": "$500 billion. That's the value Aussie homes shed in a year, on Cotality figures via ABC.",
+  "sticker": "link"
+ },
+ {
+  "date": "2026-12-16",
+  "post": "moved",
+  "style": "Then vs now",
+  "hook": "One Cotality review took the mood from 37 to 33 in a single day.",
+  "sticker": ""
  }
 ]
