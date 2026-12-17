@@ -1,17 +1,17 @@
 {
- "date": "2026-12-17",
- "weekday": "Thursday",
- "reading": 35,
- "band": "Fear",
+ "date": "2026-12-18",
+ "weekday": "Friday",
+ "reading": 40,
+ "band": "Neutral",
  "states": {
-  "nsw": 36,
-  "vic": 36,
-  "qld": 35,
-  "wa": 36,
-  "sa": 36,
-  "tas": 37,
-  "act": 36,
-  "nt": 37
+  "nsw": 40,
+  "vic": 43,
+  "qld": 41,
+  "wa": 42,
+  "sa": 41,
+  "tas": 42,
+  "act": 40,
+  "nt": 42
  },
  "captions_written": true,
  "posts": [
@@ -19,46 +19,89 @@
    "id": "story",
    "kind": "story",
    "label": "Instagram Story (every weekday)",
-   "image": "story-20261217.png",
+   "image": "story-20261218.png",
    "size": "1080x1920",
    "facts": {
-    "date": "2026-12-17",
-    "reading": 35,
-    "band": "Fear",
-    "change_since_yesterday": 1,
+    "date": "2026-12-18",
+    "reading": 40,
+    "band": "Neutral",
+    "change_since_yesterday": 5,
     "top_story": {
-     "summary": "New home loans fell 15% year on year to $166.6bn in the September quarter as investors pulled back hard.",
-     "source": "The Adviser (APRA data)"
+     "summary": "Unemployment eased to 4.8% in November and NAB and ANZ kept their 2027 rate-cut calls, a hopeful sign for borrowers after five hikes this year.",
+     "source": "The Adviser (ABS data)"
     }
    },
-   "caption": "35 and a touch less fearful than yesterday.\nBuyers: more room to bargain, says John McGrath. Sellers: new home loans are down 15% on a year ago (APRA, via The Adviser).",
-   "hashtags": "#PropertyFearAndGreed #AusProperty #PropertyMarket #HousingMarket #RealEstateAustralia",
-   "alt": "Property Fear & Greed Story for Thursday 17 December 2026: Australia reads 35 out of 100, Fear, up 1 since yesterday. What moved it: new home loans fell 15% year on year to $166.6bn in the September quarter, via The Adviser.",
-   "sticker": "Question box: \"Ask us anything about the market\""
+   "caption": "40. Out of fear and back in neutral, up 5 since yesterday.\nBetter jobs news helped lift the mood (via The Adviser).",
+   "hashtags": "#PropertyFearAndGreed #AustralianProperty #HousingMarket #PropertyMarket #AusProperty",
+   "alt": "Property Fear and Greed Story for 18 December 2026: the national gauge reads 40 out of 100, Neutral, up 5 since yesterday.",
+   "sticker": "Slider: Guess Monday's reading (reveal Monday)"
   },
   {
-   "id": "state",
+   "id": "week",
    "kind": "feed",
-   "label": "State Spotlight: Western Australia (feed: Instagram, Facebook)",
-   "image": "state-20261217.png",
+   "label": "The Week in Fear & Greed (feed: Instagram, LinkedIn, Facebook)",
+   "image": "week-20261218.png",
    "size": "1080x1350",
    "facts": {
-    "state": "Western Australia",
-    "reading": 36,
-    "band": "Fear",
-    "national": 35,
-    "rank_for_fear": "4th most fearful of 8",
-    "week_change": 0,
-    "capital": "Perth",
-    "capital_clearance": {
-     "v": 45.5,
-     "week": "2026-11-29"
-    },
-    "page": "https://fearandgreed.property/wa/"
+    "week_ending": "2026-12-18",
+    "national_now": 40,
+    "national_week_ago": 32,
+    "band": "Neutral",
+    "states_most_fearful_first": [
+     [
+      "New South Wales",
+      40
+     ],
+     [
+      "the ACT",
+      40
+     ],
+     [
+      "Queensland",
+      41
+     ],
+     [
+      "South Australia",
+      41
+     ],
+     [
+      "Western Australia",
+      42
+     ],
+     [
+      "Tasmania",
+      42
+     ],
+     [
+      "the Northern Territory",
+      42
+     ],
+     [
+      "Victoria",
+      43
+     ]
+    ]
    },
-   "caption": "WA buyers get a new way in next month. Here's how it works.\nWestern Australia sits at 36/100 today: fear, flat on last week and the 4th most fearful of 8 states.\nFrom 18 January, Keystart's shared equity pilot lets eligible buyers into an established home with a 2% deposit while the state owns up to 35% (via So Perth). It's 200 places.\nBuyers: a smaller slice to borrow. Sellers: a few more people who can get to the table.\nCheck your state at https://fearandgreed.property/wa/\nMedia sentiment, not financial advice.\nBy KeBox, your property dashboard.",
-   "hashtags": "#PropertyFearAndGreed #PerthProperty #FirstHomeBuyer #AustralianProperty #PropertyMarket #HousingMarket",
-   "alt": "State Spotlight card for Western Australia: 36 out of 100, Fear, 1 above the national reading of 35, flat on last week and 4th most fearful of 8 states, with a 30-day line chart and Perth's Cotality clearance rate of 45.5% for the weekend ending 29 November.",
+   "caption": "A week ago the mood sat at 32. Today it's 40.\nThat lifts Australian property sentiment out of fear and into neutral for the first time since late November.\nFriday's news run tipped slightly positive, with fewer gloomy headlines than most days this month.\nVictoria is the least fearful state at 43, while NSW and the ACT sit lowest at 40.\nBuyers still hold plenty of bargaining power; sellers get a little breathing room.\nCheck your state at fearandgreed.property\nMedia sentiment, not financial advice.\nBy KeBox, your property dashboard.",
+   "hashtags": "#PropertyFearAndGreed #AusProperty #PropertyMarket #MelbourneProperty #SydneyProperty #RealEstateAustralia",
+   "alt": "The Week in Fear and Greed for the week ending 18 December 2026: the national reading rose from 32 to 40, Neutral. State readings range from 40 in NSW and the ACT to 43 in Victoria.",
+   "sticker": ""
+  },
+  {
+   "id": "alert",
+   "kind": "feed",
+   "label": "Alert: Band change (feed: all platforms)",
+   "image": "alert-20261218.png",
+   "size": "1080x1350",
+   "facts": {
+    "type": "Band change",
+    "reading": 40,
+    "band": "Neutral",
+    "previous_band": "Fear"
+   },
+   "caption": "4.8%. That's where unemployment eased to in November, and it helped pull the mood out of fear.\nAustralian property sentiment has moved from Fear to Neutral, reading 40 today.\nNAB and ANZ kept their 2027 rate-cut calls after the jobs data (via The Adviser), and Domain found Victoria's new auction rules haven't dented results.\nStill some caution: Sydney prime rents led the world again, and more owners are renting out spare rooms to cover the mortgage.\nCheck your state at fearandgreed.property\nMedia sentiment, not financial advice.\nBy KeBox, your property dashboard.",
+   "hashtags": "#PropertyFearAndGreed #HousingMarket #InterestRates #AustralianProperty #FirstHomeBuyer #PropertyInvestor",
+   "alt": "Band change alert: Australian property sentiment has moved from Fear to Neutral, with the national Fear and Greed reading at 40 out of 100.",
    "sticker": ""
   }
  ]

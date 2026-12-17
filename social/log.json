@@ -82,5 +82,26 @@
   "style": "Plain-English explainer",
   "hook": "WA buyers get a new way in next month. Here's how it works.",
   "sticker": ""
+ },
+ {
+  "date": "2026-12-18",
+  "post": "story",
+  "style": "Number first",
+  "hook": "40. Out of fear and back in neutral, up 5 since yesterday.",
+  "sticker": "slider"
+ },
+ {
+  "date": "2026-12-18",
+  "post": "week",
+  "style": "Then vs now",
+  "hook": "A week ago the mood sat at 32. Today it's 40.",
+  "sticker": ""
+ },
+ {
+  "date": "2026-12-18",
+  "post": "alert",
+  "style": "The one stat",
+  "hook": "4.8%. That's where unemployment eased to in November, and it helped pull the mood out of fear.",
+  "sticker": ""
  }
 ]
